@@ -1,0 +1,11 @@
+model:
+  path: models/tfidf_model.pkl
+  alpha: 0.7
+lexicon:
+  path: data/lexicon.csv
+alerting:
+  tau: -0.25
+  delta: 0.15
+backend:
+  host: 0.0.0.0
+  port: 8000
